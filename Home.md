@@ -29,5 +29,6 @@ npx x-openapi-flow validate openapi.yaml --profile strict
 - [Quickstart](Quickstart)
 - [CLI Reference](CLI-Reference)
 - [Flow Model](Flow-Model)
+- [Exemplos Reais Completos](Real-Examples)
 - [Swagger-UI Integration](Swagger-UI-Integration)
 - [FAQ](FAQ)

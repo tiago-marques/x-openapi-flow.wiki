@@ -43,3 +43,9 @@ npx x-openapi-flow validate openapi.yaml --profile strict
 ```bash
 npx x-openapi-flow graph openapi.yaml --format mermaid
 ```
+
+## Exemplos completos
+
+Para cenários reais completos (com OpenAPI válido e múltiplas operações), veja:
+
+- [Exemplos Reais Completos](Real-Examples)
