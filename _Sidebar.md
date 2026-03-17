@@ -1,4 +1,4 @@
-## x-openapi-flow Wiki
+## Wiki
 
 - [Home](Home)
 
